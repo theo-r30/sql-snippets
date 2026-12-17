@@ -1,0 +1,9 @@
+# theo-r30/sql-snippets
+Thumbs.db
+build/
+*.swo
+tmp/
+.pytest_cache/
+.vscode/
+*.db
+*.sqlite
